@@ -2,10 +2,12 @@
 
 # Construction
 `new VectorDynamic(float[] values)` 
+
 Creating a new VectorDynamic will use an array on creation, the amount of variables you put in that float array will determine what dimension it is. 3d has 3 values for example.
 # Methods
 ## DistanceBetweenInArray
 **Inputs:** VectorDynamic
+
 takes the same length of another vector to return a float array, taking the distance of each VectorPoint.
 Throws an InvalidOperationException when dimensions/lengths don't match.
 ```
@@ -14,6 +16,7 @@ foreach (float i in foo) Console.WriteLine($"{foo} ");
 ```
 ## DistanceBetween
 **Inputs:** VectorDynamic
+
 takes the same length of another vector to return a float, representative of the two objects' length between each-other. Works even above 3rd dimensions. 
 Throws an InvalidOperationException when dimensions/lengths don't match
 ```
