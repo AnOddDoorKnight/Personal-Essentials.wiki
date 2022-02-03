@@ -1,2 +1,0 @@
-`new VectorDynamic(float[] values)`
-Creating a new VectorDynamic will use an array on creation, the amount of variables you put in that float array will determine what dimension it is. 3d has 3 values for example. 
